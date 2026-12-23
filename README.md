@@ -65,6 +65,9 @@ Explore the different parts of the reading experience.
       <p align="center"><strong>04. Reading Features</strong></p>
     </td>
   </tr>
+  <tr>
+    <img width="1920" height="1080" alt="the-reader-desktop-16x9" src="https://github.com/user-attachments/assets/befd2f5b-96c7-4c66-b780-2ace5188a90d" />
+  </tr>
 </table>
 
 ## Demo
