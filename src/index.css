@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@theme { --font-serif: "Newsreader", Georgia, serif; }
+@keyframes next { to { transform: rotateY(-180deg); filter: brightness(.95); } }
+@keyframes prev { to { transform: rotateY(180deg); filter: brightness(.95); } }
+@keyframes back { from { transform: rotateY(-180deg); } to { transform: rotateY(0); } }
+.turn-next { animation: next .6s cubic-bezier(.45,.05,.25,1) forwards; }
+.turn-prev { animation: prev .6s cubic-bezier(.45,.05,.25,1) forwards; }
+.turn-back { animation: back .6s cubic-bezier(.45,.05,.25,1) forwards; }
+.pages { background: repeating-linear-gradient(90deg, #f8f2e4 0 2px, #cfc4ac 3px); }
+@keyframes fade { from { opacity: 0; } }
+.fade-in { animation: fade .6s ease both; }
+html, body { overflow: hidden; overscroll-behavior: none; }
+.vignette { background: linear-gradient(90deg, rgb(8 16 14 / .55), transparent 45%), radial-gradient(ellipse at center, transparent 55%, rgb(0 0 0 / .45)); }
+
+/* plain cover for the instant before the front door is drawn */
+.splash { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: #0f1a17; color: #e8c87a; font-family: var(--font-serif); font-size: 34px; transition: opacity .35s, visibility .35s; }
+.splash-gone { opacity: 0; visibility: hidden; pointer-events: none; }
+@keyframes appear { from { opacity: 0; transform: translateY(14px); } }
+.hero-in > *, .slide-in, .rise { animation: appear .5s cubic-bezier(.2,.7,.2,1) both; }
+.hero-in > :nth-child(2) { animation-delay: .08s; }
+.hero-in > :nth-child(3) { animation-delay: .16s; }
+.hero-in > :nth-child(4) { animation-delay: .24s; }
+.hero-in > :nth-child(5) { animation-delay: .32s; }
+.hero-in h1 span { display: block; }
+@media (prefers-reduced-motion: reduce) { .hero-in > *, .slide-in, .rise { animation: none; } }
+
+/* brand intro */
+.intro { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 42%, #24382f, #0f1a17 68%); }
+.intro svg { width: min(92vw, 820px); max-height: 80vh; overflow: visible; }
+.intro-card { position: absolute; inset: 0; display: grid; place-items: center; padding: 0 16px; text-align: center; font: italic 700 clamp(48px, 12vw, 150px)/1 var(--font-serif); overflow: hidden; }
+
+section[hidden] { display: none !important; }
