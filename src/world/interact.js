@@ -8,7 +8,7 @@ const DAY = 864e5
 
 export const interact = {
   setupTouch() {
-    this.almariSwing = 1; this.shutter = 0; this.zk = 0; this.look = null
+    this.almariSwing = 0; this.shutter = 0; this.zk = 0; this.look = null
     this.windowUnit.userData.tap = 'window'
     this.deskClock.userData.tap = 'clock'
     this.photos.forEach((f, i) => {

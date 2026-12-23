@@ -25,7 +25,7 @@ export default function App() {
   const [books, setBooks] = useState([]), [loaded, setLoaded] = useState(false), [current, setCurrent] = useState(null), [status, setStatus] = useState('')
   const [query, setQuery] = useState(''), [sort, setSort] = useState('recent'), [favOnly, setFavOnly] = useState(false)
   const [station, setStation] = useState(0), [heldId, setHeld] = useState(null), [busy, setBusy] = useState(false), [hover, setHover] = useState('')
-  const [look, setLook] = useState(null), [almariOpen, setAlmariOpen] = useState(true)
+  const [look, setLook] = useState(null), [almariOpen, setAlmariOpen] = useState(false)
   const [shelf, setShelf] = useState({ page: 0, pages: 1, matches: 0 }), [dragging, setDragging] = useState(false), [list, setList] = useState(false)
   const [edit, setEdit] = useState(null), [removed, setRemoved] = useState(null), [finished, setFinished] = useState('')
   const [ready, setReady] = useState(false), [open, setOpen] = useState(false), [flat, setFlat] = useState(false)
