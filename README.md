@@ -11,11 +11,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-2026-61DAFB?logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=black" alt="React">
   <img src="https://img.shields.io/badge/Vite-Fast%20Builds-646CFF?logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/Three.js-3D%20Experience-black?logo=threedotjs" alt="Three.js">
   <img src="https://img.shields.io/badge/PDF.js-PDF%20Rendering-red" alt="PDF.js">
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License">
 </p>
 
 ---
@@ -79,8 +78,10 @@ Explore the different parts of the reading experience.
 
 - Explore an interactive, walkable 3D library.
 - Pick up books and move them between shelves.
+- The almari doors start closed and can be opened when you reach the shelves.
 - Navigate the library using intuitive controls.
 - Switch to a list-based library when WebGL is unavailable.
+- The opening animation starts automatically and can be skipped.
 
 ### Personal PDF Management
 
@@ -121,6 +122,7 @@ Explore the different parts of the reading experience.
 - Touch-friendly page navigation.
 - Swipe and tap interactions.
 - On-screen controls for smaller screens.
+- Sound effects are generated in the browser. Browser autoplay policies may require a click or key press before they can be heard.
 
 ## Keyboard Shortcuts
 
@@ -156,13 +158,13 @@ Make sure you have the following installed:
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/manoj-chavan-13/theReader.git
 ```
 
 **2. Navigate to the project directory**
 
 ```bash
-cd YOUR_REPOSITORY
+cd theReader
 ```
 
 **3. Install dependencies**
