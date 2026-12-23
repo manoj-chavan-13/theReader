@@ -68,11 +68,7 @@ Explore the different parts of the reading experience.
 
 </table>
 
-## Demo
 
-Experience the application in action.
-
-**Coming soon — interactive product walkthrough.**
 
 ## Features
 
