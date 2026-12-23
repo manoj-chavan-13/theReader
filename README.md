@@ -36,6 +36,9 @@ Your library stays in your browser. Your books remain yours.
   <img src="https://github.com/user-attachments/assets/e5976bab-6808-4d30-b651-c96659ec4096" alt="The Reader main application interface" width="100%">
 </p>
 
+https://github.com/user-attachments/assets/309d9737-e3db-4b9b-8ce4-f0a947320653
+
+
 <p align="center">
   <em>A personal digital library designed for a more immersive reading experience.</em>
 </p>
