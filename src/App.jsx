@@ -5,10 +5,9 @@ import { allBooks, putBook, removeBook } from './db'
 import { openPdf, renderPage } from './pdf'
 import Reader from './Reader.jsx'
 import Intro from './brand/Intro.jsx'
-import { Wordmark } from './brand/Logo.jsx'
 import { spreadStep, spreadStart } from './layout'
 import { World, LAST } from './world/World'
-import { play, needsTap, unlock, setMuted, listenForClicks } from './sound'
+import { play, listenForClicks } from './sound'
 import SoundButton from './SoundButton.jsx'
 
 const dataUrl = blob => new Promise(res => { const f = new FileReader(); f.onload = () => res(f.result); f.readAsDataURL(blob) })
@@ -29,7 +28,7 @@ export default function App() {
   const [shelf, setShelf] = useState({ page: 0, pages: 1, matches: 0 }), [dragging, setDragging] = useState(false), [list, setList] = useState(false)
   const [edit, setEdit] = useState(null), [removed, setRemoved] = useState(null), [finished, setFinished] = useState('')
   const [ready, setReady] = useState(false), [open, setOpen] = useState(false), [flat, setFlat] = useState(false)
-  const [intro, setIntro] = useState(true), [gate, setGate] = useState(needsTap)
+  const [intro, setIntro] = useState(true)
   useEffect(listenForClicks, [])
   const canvas = useRef(null), world = useRef(null), panels = useRef([]), rail = useRef(null), booksRef = useRef([]), leaving = useRef(false), timer = useRef(0)
   booksRef.current = books
@@ -276,14 +275,7 @@ export default function App() {
 
       {current && <Reader {...current} onClose={s => leave(false, s)} onFinish={s => leave(true, s)} />}
       <div className={`splash ${ready && loaded ? 'splash-gone' : ''}`} aria-hidden="true" />
-      {intro && ready && loaded && !gate && <Intro onDone={() => setIntro(false)} />}
-      {gate && ready && loaded && (
-        <div className="absolute inset-0 z-[70] flex flex-col items-center justify-center gap-4 bg-[#0f1a17] px-6 text-center">
-          <Wordmark className="h-12 w-auto text-[#f4ead5]" />
-          <button autoFocus className={`${gold} mt-4`} onClick={() => unlock().then(() => setGate(false))}>Enter the reading room</button>
-          <button className="text-sm text-stone-300 underline" onClick={() => { setMuted(true); setGate(false) }}>Enter without sound</button>
-        </div>
-      )}
+      {intro && ready && loaded && <Intro onDone={() => setIntro(false)} />}
     </div>
   )
 }
