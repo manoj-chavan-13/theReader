@@ -62,6 +62,10 @@ npm run preview
 
 The generated `dist/` directory can be deployed to a static web host. The site must be served over HTTP(S); opening the HTML file directly may not work correctly.
 
+## Animated logo
+
+A standalone SVG version of the opening logo animation is included at [`SVG/the-reader-logo-animation.svg`](SVG/the-reader-logo-animation.svg). It contains its own vector artwork and animation, so it can be previewed in a browser or embedded as an image.
+
 ## Built with
 
 - React
