@@ -65,9 +65,7 @@ Explore the different parts of the reading experience.
       <p align="center"><strong>04. Reading Features</strong></p>
     </td>
   </tr>
-  <tr>
-    <img width="100%" alt="the-reader-desktop-16x9" src="https://github.com/user-attachments/assets/befd2f5b-96c7-4c66-b780-2ace5188a90d" />
-  </tr>
+
 </table>
 
 ## Demo
@@ -246,11 +244,7 @@ Digital reading does not have to feel like managing files.
 
 A personal space for your books, your reading habits, and your next chapter.
 
-## Animated Logo
 
-A standalone SVG version of the opening logo animation is included at [`SVG/the-reader-logo-animation.svg`](SVG/the-reader-logo-animation.svg). It contains its own vector artwork and animation, so it can be previewed in a browser or embedded as an image.
-
----
 
 <p align="center">
   <strong>The Reader</strong><br>
